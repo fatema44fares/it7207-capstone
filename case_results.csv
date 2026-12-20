@@ -1,0 +1,11 @@
+case,expected,actual,pass
+valid 1 (row_id 1391),accepted; true label 1,"class 1 (score 0.97912, v1.0)",True
+valid 2 (row_id 3829),accepted; true label 1,"class 1 (score 0.650746, v1.0)",True
+valid 3 (row_id 926),accepted; true label 1,"class 1 (score 0.939393, v1.0)",True
+valid 4 (row_id 1529),accepted; true label 0,"class 0 (score 0.000128, v1.0)",True
+valid 5 (row_id 8572),accepted; true label 0,"class 0 (score 0.000398, v1.0)",True
+valid 6 (row_id 4330),accepted; true label 0,"class 0 (score 0.001164, v1.0)",True
+invalid 1: missing field (no torque_nm),rejected by client,rejected before AWS: Missing field(s): torque_nm,True
+invalid 2: unsupported Type 'X',rejected by client,"rejected before AWS: Unsupported Type 'X'. Use one of ['H', 'L', 'M']",True
+invalid 3: non-numeric value (rpm='abc'),rejected by client,"rejected before AWS: rpm must be numeric, got 'abc'",True
+invalid 4: non-finite value (torque=inf),rejected by client,"rejected before AWS: torque_nm must be a finite number, got 'inf'",True

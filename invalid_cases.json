@@ -1,0 +1,6 @@
+[
+  {"name": "missing field (no torque_nm)", "input": {"type": "M", "air_temp_k": 298.1, "process_temp_k": 308.6, "rpm": 1551, "tool_wear_min": 0}},
+  {"name": "unsupported Type 'X'", "input": {"type": "X", "air_temp_k": 298.1, "process_temp_k": 308.6, "rpm": 1551, "torque_nm": 42.8, "tool_wear_min": 0}},
+  {"name": "non-numeric value (rpm='abc')", "input": {"type": "M", "air_temp_k": 298.1, "process_temp_k": 308.6, "rpm": "abc", "torque_nm": 42.8, "tool_wear_min": 0}},
+  {"name": "non-finite value (torque=inf)", "input": {"type": "M", "air_temp_k": 298.1, "process_temp_k": 308.6, "rpm": 1551, "torque_nm": "inf", "tool_wear_min": 0}}
+]

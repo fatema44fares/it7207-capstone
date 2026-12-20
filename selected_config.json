@@ -1,0 +1,15 @@
+{
+  "model_version": "v1.0",
+  "hyperparameters": {
+    "objective": "binary:logistic",
+    "num_round": 100,
+    "max_depth": 4,
+    "eta": 0.2,
+    "seed": 42
+  },
+  "threshold": 0.3,
+  "selected": "threshold change",
+  "change_made": "classification threshold tuned on validation F1 (test set not used)",
+  "val_f1_original": 0.7391304347826086,
+  "val_f1_changed": 0.7766990291262136
+}

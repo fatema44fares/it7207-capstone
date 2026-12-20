@@ -1,0 +1,10 @@
+{
+  "transform_job_name": "ai4i-batch-20261216-201515",
+  "status": "Completed",
+  "instance_type": "ml.m5.xlarge",
+  "records": 1500,
+  "job_seconds_start_to_end": 98.598,
+  "wall_clock_seconds_incl_startup": 272.0,
+  "model_data": "s3://c231105a5813505l16875533t1w846338192-sandboxbucket-zhmbcq6smvhd/capstone-ai4i/output/ai4i-xgb-2026-12-16-19-22-09-495/output/model.tar.gz",
+  "output_s3": "s3://c231105a5813505l16875533t1w846338192-sandboxbucket-zhmbcq6smvhd/capstone-ai4i/batch-output/20261216-201515"
+}

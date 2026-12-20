@@ -1,0 +1,41 @@
+{
+  "model_version": "v1.0",
+  "feature_order": [
+    "Type",
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]"
+  ],
+  "type_map": {
+    "L": 0,
+    "M": 1,
+    "H": 2
+  },
+  "units": {
+    "Type": "L, M or H",
+    "Air temperature [K]": "Kelvin",
+    "Process temperature [K]": "Kelvin",
+    "Rotational speed [rpm]": "rpm",
+    "Torque [Nm]": "Nm",
+    "Tool wear [min]": "minutes"
+  },
+  "raw_field_names": {
+    "type": "Type",
+    "air_temp_k": "Air temperature [K]",
+    "process_temp_k": "Process temperature [K]",
+    "rpm": "Rotational speed [rpm]",
+    "torque_nm": "Torque [Nm]",
+    "tool_wear_min": "Tool wear [min]"
+  },
+  "split": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15,
+    "stratified": true,
+    "seed": 42
+  },
+  "scaler": null,
+  "dataset_sha256": "dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e"
+}

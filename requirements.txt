@@ -1,0 +1,8 @@
+run pip install xgboost==1.7.6 pytest there .pandas
+numpy
+scikit-learn
+matplotlib
+xgboost==1.7.6        
+boto3
+sagemaker>=2.200,<3     
+pytest

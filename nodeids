@@ -1,0 +1,18 @@
+[
+  "tests/test_client.py::test_example_invalid_cases_file_all_rejected",
+  "tests/test_client.py::test_feature_order_and_encoding",
+  "tests/test_client.py::test_missing_field",
+  "tests/test_client.py::test_negative_values_rejected",
+  "tests/test_client.py::test_non_finite[-inf]",
+  "tests/test_client.py::test_non_finite[inf0]",
+  "tests/test_client.py::test_non_finite[inf1]",
+  "tests/test_client.py::test_non_finite[nan0]",
+  "tests/test_client.py::test_non_finite[nan1]",
+  "tests/test_client.py::test_non_numeric[None]",
+  "tests/test_client.py::test_non_numeric[True]",
+  "tests/test_client.py::test_non_numeric[]",
+  "tests/test_client.py::test_non_numeric[abc]",
+  "tests/test_client.py::test_non_numeric[value3]",
+  "tests/test_client.py::test_numeric_strings_are_accepted",
+  "tests/test_client.py::test_unsupported_type"
+]

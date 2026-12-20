@@ -1,0 +1,4 @@
+split,rows,class_0,class_1
+train,7000,6763,237
+validation,1500,1449,51
+test,1500,1449,51
